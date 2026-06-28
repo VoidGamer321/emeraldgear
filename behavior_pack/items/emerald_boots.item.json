@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emeraldgear:emerald_boots",
+      "category": "Equipment",
+      "is_experimental": false,
+      "register_to_creative_menu": false
+    },
+    "components": {
+      "minecraft:icon": "textures/items/emerald_boots",
+      "minecraft:wearable": { "slot": "slot.armor.feet" },
+      "minecraft:display_name": { "value": "Emerald Boots" },
+      "minecraft:durability": { "max_durability": 430 },
+      "minecraft:armor": {
+        "protection": 3
+      },
+      "minecraft:enchantable": { "value": 22, "slot_type": "armor_feet" }
+    }
+  }
+}

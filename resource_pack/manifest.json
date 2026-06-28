@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "EmeraldGear RP - resource pack (generated emerald textures).",
+    "name": "EmeraldGear Resource Pack",
+    "uuid": "4f2d2a91-3bd5-4f02-8b83-4a2b78c5b333",
+    "version": [1, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Textures and models for EmeraldGear placeholder assets",
+      "uuid": "c7a58012-e5e4-4d93-8b2b-11a5a3d2be44",
+      "version": [1, 0, 0]
+    }
+  ]
+}

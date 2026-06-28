@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emeraldgear:emerald_chestplate",
+      "category": "Equipment",
+      "is_experimental": false,
+      "register_to_creative_menu": false
+    },
+    "components": {
+      "minecraft:icon": "textures/items/emerald_chestplate",
+      "minecraft:wearable": { "slot": "slot.armor.chest" },
+      "minecraft:display_name": { "value": "Emerald Chestplate" },
+      "minecraft:durability": { "max_durability": 592 },
+      "minecraft:armor": {
+        "protection": 8
+      },
+      "minecraft:enchantable": { "value": 22, "slot_type": "armor_chest" }
+    }
+  }
+}

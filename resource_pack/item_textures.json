@@ -1,0 +1,10 @@
+{
+  "resource_pack_name": "emeraldgear_textures",
+  "texture_data": {
+    "textures/items/emerald_sword": { "textures": ["textures/items/emerald_sword"] },
+    "textures/items/emerald_helmet": { "textures": ["textures/items/emerald_helmet"] },
+    "textures/items/emerald_chestplate": { "textures": ["textures/items/emerald_chestplate"] },
+    "textures/items/emerald_leggings": { "textures": ["textures/items/emerald_leggings"] },
+    "textures/items/emerald_boots": { "textures": ["textures/items/emerald_boots"] }
+  }
+}

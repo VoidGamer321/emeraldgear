@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emeraldgear:emerald_helmet",
+      "category": "Equipment",
+      "is_experimental": false,
+      "register_to_creative_menu": false
+    },
+    "components": {
+      "minecraft:icon": "textures/items/emerald_helmet",
+      "minecraft:wearable": { "slot": "slot.armor.head" },
+      "minecraft:display_name": { "value": "Emerald Helmet" },
+      "minecraft:durability": { "max_durability": 407 },
+      "minecraft:armor": {
+        "protection": 3
+      },
+      "minecraft:enchantable": { "value": 22, "slot_type": "armor_head" }
+    }
+  }
+}

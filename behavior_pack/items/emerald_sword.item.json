@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emeraldgear:emerald_sword",
+      "category": "Equipment",
+      "is_experimental": false,
+      "register_to_creative_menu": false
+    },
+    "components": {
+      "minecraft:icon": "textures/items/emerald_sword",
+      "minecraft:hand_equipped": {},
+      "minecraft:display_name": { "value": "Emerald Sword" },
+      "minecraft:durability": { "max_durability": 2031 },
+      "minecraft:attack": {
+        "damage": 10.0,
+        "on_use_effects": []
+      },
+      "minecraft:enchantable": { "value": 22, "slot_type": "weapon" }
+    }
+  }
+}

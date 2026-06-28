@@ -1,0 +1,28 @@
+{
+  "explorer": {
+    "chance_per_block_percent": 1.0,
+    "min_amount": 1,
+    "max_amount": 3,
+    "diamond_vs_emerald_ratio": 0.5,
+    "particle": "totem_of_undying"
+  },
+  "sword": {
+    "weapon_id": "emeraldgear:emerald_sword",
+    "damage_bonus": 10.0,
+    "durability": 2031,
+    "enchantability": 22
+  },
+  "armor": {
+    "armor_ids": [
+      "emeraldgear:emerald_helmet",
+      "emeraldgear:emerald_chestplate",
+      "emeraldgear:emerald_leggings",
+      "emeraldgear:emerald_boots"
+    ]
+  },
+  "villager_trades": {
+    "professions": ["armorer", "weaponsmith", "toolsmith"],
+    "chance_to_include_percent": 5.0,
+    "trade_level": 5
+  }
+}

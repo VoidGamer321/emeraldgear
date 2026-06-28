@@ -1,0 +1,19 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "EmeraldGear BP - behavior pack (Beta scripting).",
+    "name": "EmeraldGear Behavior Pack",
+    "uuid": "17d4f0a4-4f4d-4b2c-9b8d-9c5f9b9b1f11",
+    "version": [1, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "scripting",
+      "description": "EmeraldGear script module",
+      "uuid": "a8b9c6d7-e8f1-4c2a-91aa-0d2f6e3a4b22",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": []
+}

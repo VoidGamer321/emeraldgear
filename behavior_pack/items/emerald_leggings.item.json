@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emeraldgear:emerald_leggings",
+      "category": "Equipment",
+      "is_experimental": false,
+      "register_to_creative_menu": false
+    },
+    "components": {
+      "minecraft:icon": "textures/items/emerald_leggings",
+      "minecraft:wearable": { "slot": "slot.armor.legs" },
+      "minecraft:display_name": { "value": "Emerald Leggings" },
+      "minecraft:durability": { "max_durability": 555 },
+      "minecraft:armor": {
+        "protection": 6
+      },
+      "minecraft:enchantable": { "value": 22, "slot_type": "armor_legs" }
+    }
+  }
+}
